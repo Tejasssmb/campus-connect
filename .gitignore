@@ -1,0 +1,8 @@
+backend/node_modules/
+campus-connect-frontend/node_modules/
+
+backend/.env
+
+.vscode/
+
+npm-debug.log*
